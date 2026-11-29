@@ -1,0 +1,1 @@
+Primera versión de Molenwind para Android: viento y orientación para tu propio molino, avisos de cambio de viento y viento fuerte, y todos los molinos neerlandeses en el mapa.

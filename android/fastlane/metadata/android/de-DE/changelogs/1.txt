@@ -1,0 +1,1 @@
+Erste Android-Version von Molenwind: Wind und Hinweise zum Kappe-Drehen für deine eigene Mühle, Meldungen bei Winddrehung und starkem Wind und alle niederländischen Windmühlen auf der Karte.

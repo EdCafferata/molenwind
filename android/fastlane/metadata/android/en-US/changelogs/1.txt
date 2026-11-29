@@ -1,0 +1,1 @@
+First Android version of Molenwind: wind and cap-turning advice for your own windmill, alerts for wind shifts and strong wind, and all Dutch windmills on the map.
