@@ -79,15 +79,30 @@ Op een eigen toestel: zet je eigen `DEVELOPMENT_TEAM` en bundle-ID in Xcode.
 - Fooien lokaal testen: Xcode → Edit Scheme → Run → Options → StoreKit Configuration → `ios/Molenwind.storekit`.
 - Logo opnieuw genereren: `python3 design/maak-logo.py <uit.png> <uit2.png>` (vereist Pillow).
 
+### Android
+Kotlin + Jetpack Compose, Android 8+ (minSdk 26). JDK 21 en de Android SDK zijn nodig.
+```bash
+cd android
+./gradlew :app:assembleDebug        # debug-APK
+./gradlew testDebugUnitTest         # unit-tests (openingstijden, Beaufort, kompas)
+```
+- De molendata komt rechtstreeks uit `ios/Molenwind/Resources/molens.json` (één bron voor beide apps).
+- Teksten: `python3 android/tools/maak_strings.py` genereert `strings.xml` (nl/en/de/fr/es) uit de iOS-`Localizable.xcstrings`.
+- Kaarten: OpenStreetMap (ontdekken, met eigen clustering) en Esri-luchtfoto's (eigen molen) via osmdroid, zonder Google-sleutel.
+- Meldingen: WorkManager ververst elk uur de verwachting en plant lokale meldingen in.
+- Debug-startopties: `adb shell am start -n info.cafferata.molenwind/.MainActivity --es startTab kaart --es toonMolen 00003`.
+- Release-signing via `MOLENWIND_*`-properties in `~/.gradle/gradle.properties` (niet in deze repo).
+
 ## Repo-indeling
 - `ios/`: SwiftUI-app (`Molenwind/`) met de molendata in `Resources/molens.json`
+- `android/`: Kotlin/Compose-app (zelfde functies, zelfde data)
 - `research/ONDERZOEK.md`: marktverkenning, databronnen en keuzes
 - `research/rce_molens.geojson`: ruwe RCE-molendataset (1.872 molens, WGS84)
 - `design/`: logo en het script dat het logo tekent
 - `screenshots/`: schermafbeeldingen
 
 ## Nog te doen
-Instelbare drempels per molen, widget en Apple Watch, een molenaarsknop "ik ben er nu" (live open), Android.
+Instelbare drempels per molen, widget en Apple Watch, een molenaarsknop "ik ben er nu" (live open).
 
 ## Licentie
 Code: [MIT](LICENSE). Data: zie de tabel hierboven.
