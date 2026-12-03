@@ -73,9 +73,11 @@ Android staat nog niet op Play (3 dec: 404) → "Android is on its way", alleen 
 | 2026-12-03 | Velociped (DE; Holland, Rad & Segeln Friesland) | info@velociped.de (velociped.de/kontakt) | verstuurd 11:21 (DE) |
 | 2026-12-03 | Radweg-Reisen (DE; Holland Rad & Schiff) | info@radweg-reisen.com (radweg-reisen.com/kontakt) | verstuurd 11:21 (DE) |
 | 2026-12-03 | Eurobike (AT; Radreisen Niederlande) | office@eurobike.at (eurobike.at/kontakt) | verstuurd 11:21 (DE) |
+| 2026-12-03 | Headwater (UK; self-guided Amsterdam–Brussels cycling) | sales@headwater.com (headwater.com/contact-us) | verstuurd 12:20 (EN) |
+| 2026-12-03 | Dutch Bike Tours (NL; self-guided cycle tours Netherlands) | info@dutch-biketours.com (dutchbiketours.com/contact) | verstuurd 12:20 (EN) |
+| 2026-12-03 | Cycling Holidays Holland (NL; Highlights of South Holland, Zaanse Schans) | info@cyclingholidaysholland.com (cyclingholidaysholland.com/contact) | verstuurd 12:20 (EN) |
 
-Gevonden, nog niet gemaild (adres zichtbaar, NL-reizen gecheckt): Headwater (UK, Amsterdam–Brussels cycling; sales@headwater.com).
-Geen adres zichtbaar (alleen formulier): Skedaddle, Cycling for Softies, Inntravel, Macs Adventure, UTracks, Rad-Reisen.de.
+Geen adres zichtbaar (alleen formulier): Pure Adventures, ExperiencePlus, Bike & Boat Tours, Holland Cycle Tours, Sawadee, Freewheeling, Skedaddle, Cycling for Softies, Inntravel, Macs Adventure, UTracks, Rad-Reisen.de.
 
 Geen adres zichtbaar (alleen formulier/Cloudflare-obfuscatie) → overslaan of Ed: Tours & Tickets, Boat Bike Tours (tel. +31 20 72 35 400),
 Yellow Bike, Holland Bike Tours. tulipcruises.com: verbinding geweigerd.
