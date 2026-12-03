@@ -1,0 +1,18 @@
+Dear VBT team,
+
+I'm writing because your Netherlands bike & boat tours (Springtime in Holland, with Kinderdijk) takes many international cyclists right through the Dutch windmill landscape.
+
+Molenwind is a free iPhone app that puts more than 1,200 working and historic Dutch windmills on one map: photo, type, year built, opening hours where known, and a "good day for turning" indication based on the local wind. It works in English, Dutch, German, French and Spanish, needs no account and has no ads (open source; only voluntary tips).
+
+- App Store: https://apps.apple.com/app/molenwind/id6836030027
+- Website: https://cafferata.info/molenwind/
+
+For your guests it is a handy companion on the bike or the boat: open the map, see which mills are nearby, and find out which ones can be visited that day - well beyond Kinderdijk and the Zaanse Schans.
+
+An Android version is on its way. If you think the app is useful for your guests, feel free to mention it in your pre-trip information or tour notes. And if you have feedback or ideas, just reply to this mail.
+
+Kind regards,
+
+Ed Cafferata
+The IT Crowd, maker of Molenwind
+https://cafferata.info/molenwind/

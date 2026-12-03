@@ -67,6 +67,15 @@ Android staat nog niet op Play (3 dec: 404) → "Android is on its way", alleen 
 | 2026-12-03 | Cycletours Holland (fiets + boot, Historic Holland/Kinderdijk, Texel) | information@cycletours.nl (cycletours.com footer) | verstuurd 10:22 |
 | 2026-12-03 | Mike's Bike Tours Amsterdam (Countryside + Zaanse Schans e-bike) | mikestoursamsterdam@gmail.com (mikesbiketoursamsterdam.com "Email Us") | verstuurd 10:22 |
 | 2026-12-03 | Wetlands Safari (kano Waterland) | info@wetlandssafari.nl (wetlandssafari.nl/nl/english/ footer) | verstuurd 10:22 |
+| 2026-12-03 | Randonnée Tours (CA; Amsterdam–Bruges biking 8 days) | info@randonneetours.com (randonneetours.com/contact-us) | verstuurd 11:21 (EN) |
+| 2026-12-03 | VBT (US; Netherlands bike & boat, Springtime in Holland/Kinderdijk) | info@vbt.com (vbt.com/contact-us) | verstuurd 11:21 (EN) |
+| 2026-12-03 | TripSite (US; bike & barge Wadden/IJsselmeer, Amsterdam–Bruges) | info@tripsite.com (tripsite.com/contact) | verstuurd 11:21 (EN) |
+| 2026-12-03 | Velociped (DE; Holland, Rad & Segeln Friesland) | info@velociped.de (velociped.de/kontakt) | verstuurd 11:21 (DE) |
+| 2026-12-03 | Radweg-Reisen (DE; Holland Rad & Schiff) | info@radweg-reisen.com (radweg-reisen.com/kontakt) | verstuurd 11:21 (DE) |
+| 2026-12-03 | Eurobike (AT; Radreisen Niederlande) | office@eurobike.at (eurobike.at/kontakt) | verstuurd 11:21 (DE) |
+
+Gevonden, nog niet gemaild (adres zichtbaar, NL-reizen gecheckt): Headwater (UK, Amsterdam–Brussels cycling; sales@headwater.com).
+Geen adres zichtbaar (alleen formulier): Skedaddle, Cycling for Softies, Inntravel, Macs Adventure, UTracks, Rad-Reisen.de.
 
 Geen adres zichtbaar (alleen formulier/Cloudflare-obfuscatie) → overslaan of Ed: Tours & Tickets, Boat Bike Tours (tel. +31 20 72 35 400),
 Yellow Bike, Holland Bike Tours. tulipcruises.com: verbinding geweigerd.
