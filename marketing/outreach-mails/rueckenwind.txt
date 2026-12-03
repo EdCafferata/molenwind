@@ -1,0 +1,18 @@
+Liebes Rückenwind-Team,
+
+ich schreibe Ihnen, weil Ihre Radreisen in den Niederlanden (u. a. rund ums IJsselmeer und nach Giethoorn) viele Radreisende mitten durch die niederländische Mühlenlandschaft führen.
+
+Molenwind ist eine kostenlose iPhone-App, die mehr als 1.200 aktive und historische niederländische Wind- und Wassermühlen auf einer Karte zeigt: Foto, Mühlentyp, Baujahr, Öffnungszeiten (soweit bekannt) und ein Hinweis, ob heute ein guter Tag zum Drehen ist, basierend auf dem Wind vor Ort. Die App gibt es auf Deutsch, Englisch, Niederländisch, Französisch und Spanisch, ohne Konto und ohne Werbung (Open Source; nur freiwilliges Trinkgeld).
+
+- App Store: https://apps.apple.com/app/molenwind/id6836030027
+- Website: https://cafferata.info/molenwind/
+
+Für Ihre Gäste ist sie ein praktischer Begleiter auf dem Rad oder an Bord: Karte öffnen, Mühlen in der Nähe sehen und erfahren, welche man heute besichtigen kann - weit über Kinderdijk und die Zaanse Schans hinaus.
+
+Eine Android-Version ist in Arbeit. Wenn Sie die App für Ihre Gäste nützlich finden, erwähnen Sie sie gern in Ihren Reiseunterlagen. Über Feedback oder Ideen freue ich mich - antworten Sie einfach auf diese Mail.
+
+Mit freundlichen Grüßen
+
+Ed Cafferata
+The IT Crowd, Entwickler von Molenwind
+https://cafferata.info/molenwind/
