@@ -1,0 +1,18 @@
+Dear Mike's Bike Tours team,
+
+I'm writing because your Countryside and Zaanse Schans windmill e-bike tours introduce a lot of visitors to their very first Dutch windmill.
+
+Molenwind is a free iPhone app that puts more than 1,200 working and historic Dutch windmills on one map: photo, type, year built, opening hours where known, and a "good day for turning" indication based on the local wind. It works in English, Dutch, German, French and Spanish, needs no account and has no ads (open source; only voluntary tips).
+
+- App Store: https://apps.apple.com/app/molenwind/id6836030027
+- Website: https://cafferata.info/molenwind/
+
+Many of your guests will want to see more mills after the tour. With the app they can find the nearest ones, wherever they travel next in the Netherlands.
+
+An Android version is on its way. If you think the app is useful for your guests, feel free to mention it in your pre-trip information or tour notes. And if you have feedback or ideas, just reply to this mail.
+
+Kind regards,
+
+Ed Cafferata
+The IT Crowd, maker of Molenwind
+https://cafferata.info/molenwind/

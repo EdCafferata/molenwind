@@ -56,6 +56,23 @@ Pitch: kaart met 1.200+ molens, dichtstbijzijnde molens, openingsinfo en route e
 
 Volgende kandidaten (live gezien 20 nov): @iamsterdam (349K, alleen A'dam), @wonderful_holland (15K, geen DM-knop → alleen via tag/mail). 22 nov afgevallen: @netherlands (= overheid/handel, geen toerisme), @rpphermans (vooral Azië, volgt 2,3K). Nieuw gezien 22 nov (IG-zoek 'molen museum' + suggesties): molenmuseumtezevenhuizen, museummolen_de_walvisch, middelstemolen (papierfabriek-museum), exploring.dutch…, this.is.holland, visitbrabant, regio.arnhem. Ook per mail: NBTC/holland.com, ANWB, VVV's in molenregio's.
 
+### Reisorganisaties met reizen naar NL (Ed, "Claude???"-mail 3 dec 2026 09:25)
+Opdracht: "deze 5 uur" (≈ runs 10:19–14:19 op 3 dec) zo veel mogelijk organisaties mailen die reizen naar Nederland aanbieden; doel
+>1.000 downloads vóór eind 2026. Werkwijze: per run ~3–8 **persoonlijke** 1-op-1-mails (Engels, mails in `outreach-mails/<slug>.txt`),
+alleen adressen die zichtbaar op de eigen site staan; geen bulk vanaf de NAS (reputatie mailserver; outlook/hotmail geblokkeerd).
+Android staat nog niet op Play (3 dec: 404) → "Android is on its way", alleen App Store-link.
+
+| Datum | Organisatie | Adres (bron) | Status |
+|---|---|---|---|
+| 2026-12-03 | Cycletours Holland (fiets + boot, Historic Holland/Kinderdijk, Texel) | information@cycletours.nl (cycletours.com footer) | verstuurd 10:22 |
+| 2026-12-03 | Mike's Bike Tours Amsterdam (Countryside + Zaanse Schans e-bike) | mikestoursamsterdam@gmail.com (mikesbiketoursamsterdam.com "Email Us") | verstuurd 10:22 |
+| 2026-12-03 | Wetlands Safari (kano Waterland) | info@wetlandssafari.nl (wetlandssafari.nl/nl/english/ footer) | verstuurd 10:22 |
+
+Geen adres zichtbaar (alleen formulier/Cloudflare-obfuscatie) → overslaan of Ed: Tours & Tickets, Boat Bike Tours (tel. +31 20 72 35 400),
+Yellow Bike, Holland Bike Tours. tulipcruises.com: verbinding geweigerd.
+Volgende kandidaten: Context Travel, fiets-/bootreizen (Fietsvakantiewinkel, SNP, Tulip/Keukenhof-tours), incoming DMC's, buitenlandse
+touroperators met NL-reizen (DE/UK/FR), Kinderdijk-groepsreserveringen (kinderdijk.com/for-tour-operators; Kinderdijk zelf al gemaild 19 nov).
+
 **Android-tally:** 1 antwoord → AKG: meerderheid van ~70 leden Android.
 
 ## Volgende kandidaten (eerst contactpagina live checken)
