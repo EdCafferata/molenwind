@@ -1,0 +1,18 @@
+Bonjour à l'équipe de La Balaguère,
+
+Je vous écris parce que vos randonnées et séjours aux Pays-Bas font découvrir à de nombreux voyageurs le paysage des moulins hollandais.
+
+Molenwind est une application iPhone gratuite qui réunit plus de 1 200 moulins à vent néerlandais, en activité ou historiques, sur une seule carte : photo, type, année de construction, horaires d'ouverture quand ils sont connus, et une indication « bon jour pour tourner » selon le vent local. Elle fonctionne en français, anglais, néerlandais, allemand et espagnol, sans compte ni publicité (open source ; uniquement des pourboires volontaires).
+
+- App Store : https://apps.apple.com/app/molenwind/id6836030027
+- Site web : https://cafferata.info/molenwind/
+
+Pour vos voyageurs, c'est un compagnon pratique en chemin : ouvrir la carte, voir quels moulins sont à proximité et savoir lesquels se visitent ce jour-là - bien au-delà de Kinderdijk et de la Zaanse Schans.
+
+Une version Android est en préparation. Si l'application vous semble utile, n'hésitez pas à la mentionner dans vos informations avant le départ ou vos carnets de route. Et pour toute remarque ou idée, il suffit de répondre à ce mail.
+
+Bien cordialement,
+
+Ed Cafferata
+The IT Crowd, créateur de Molenwind
+https://cafferata.info/molenwind/

@@ -79,6 +79,13 @@ Android staat nog niet op Play (3 dec: 404) → "Android is on its way", alleen 
 | 2026-12-03 | BikeTours.com (US; Holland bike tours + day tours) | info@biketours.com (biketours.com/contact) | verstuurd 13:21 (EN) |
 | 2026-12-03 | Rückenwind Reisen (DE; Radreisen IJsselmeer/Giethoorn) | info@rueckenwind.de (rueckenwind.de/kontakt) | verstuurd 13:21 (DE) |
 | 2026-12-03 | Natours (DE; Radreisen Niederlande) | info@natours.de (natours.de/kontakt) | verstuurd 13:21 (DE) |
+| 2026-12-03 | Context Travel (Amsterdam walks/day trips) | info@contexttravel.com (contexttravel.com/contact) | verstuurd 14:20 (EN) |
+| 2026-12-03 | Keukenhof Tours (Keukenhof/Zaanse Schans/countryside tours) | info@keukenhof-tours.com (keukenhof-tours.com/contact) | verstuurd 14:20 (EN) |
+| 2026-12-03 | La Balaguère (FR; randonnées Pays-Bas) | labalaguere@labalaguere.com (labalaguere.com/contact) | verstuurd 14:20 (FR) |
+| 2026-12-03 | SNP Natuurreizen (NL; fiets-/wandelvakanties Nederland) | info@snp.nl (snp.nl/contact) | verstuurd 14:20 (NL) |
+
+**Afgerond 3 dec 14:20** — de "5 uur" van Eds opdracht zijn om; 19 organisaties gemaild in 5 batches. Verder alleen op nieuw verzoek van Ed.
+Ook zonder adres (formulier): Allibert, Terres d'Aventure, Latitudes Vélo, Fietsvakantiewinkel. Tulip Festival Amsterdam = festival, geen touroperator → overgeslagen.
 
 Geen adres zichtbaar (alleen formulier): Pure Adventures, ExperiencePlus, Bike & Boat Tours, Holland Cycle Tours, Sawadee, Freewheeling, Skedaddle, Cycling for Softies, Inntravel, Macs Adventure, UTracks, Rad-Reisen.de, Wikinger, Cyclomundo, Velorizons, Backroads, Boat Bike Holland, Zuiderzee Bike Tours.
 
