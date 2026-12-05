@@ -1,0 +1,1 @@
+Primeira versão Android do Molenwind: vento e dica para girar o capelo do seu moinho, alertas de mudança de vento e vento forte, e todos os moinhos holandeses no mapa.

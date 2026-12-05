@@ -1,0 +1,22 @@
+Molenwind è un'app gratuita per mugnai e appassionati di mulini a vento nei Paesi Bassi.
+
+IL MIO MULINO, PER IL MUGNAIO
+• Scegli il tuo mulino; con la tua posizione, i mulini vicini compaiono per primi.
+• Bussola del vento: da dove viene il vento e in che direzione girare il cappello.
+• Forza del vento in Beaufort e m/s, raffiche indicate a parte, e un giudizio per la macinatura: troppo poco vento, buon tempo per macinare, forte o fermarsi.
+• Avviso quando il vento sta per girare di oltre 45° nelle prossime 12 ore.
+• Previsioni orarie e una mappa satellitare centrata sul tuo mulino, con una freccia del vento.
+• Notifiche per un cambio di vento (30 minuti prima) e per vento forte (1 ora prima).
+
+SCOPRI, PER TUTTI
+• Oltre 1.200 mulini olandesi sulla mappa, raggruppati per regione.
+• Pagina del mulino con foto, tipo, funzione, anno di costruzione e se oggi è una buona giornata per far girare le pale.
+• Orari di apertura con "aperto ora" dove noti, più indicazioni stradali e un link ad allemolens.nl.
+
+PRIVACY
+Nessun account, nessuna pubblicità, nessun tracciamento. La tua posizione resta sul tuo telefono.
+
+OPEN SOURCE
+Il codice sorgente è su GitHub (EdCafferata/molenwind). Tutte le funzioni sono gratuite. Se vuoi, puoi lasciare una mancia facoltativa nell'app.
+
+Fonti: dati dei mulini dall'Agenzia olandese per il patrimonio culturale (RCE), orari di apertura da OpenStreetMap, dati meteo da Open-Meteo.

@@ -1,0 +1,1 @@
+moinho,moleiro,vento,direção,beaufort,holanda,países baixos,patrimônio,rajadas,previsão

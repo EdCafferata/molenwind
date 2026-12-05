@@ -1,0 +1,22 @@
+Molenwind é um app gratuito para moleiros e amantes de moinhos de vento na Holanda.
+
+MEU MOINHO, PARA O MOLEIRO
+• Escolha o seu moinho; com a sua localização, os moinhos próximos aparecem primeiro.
+• Bússola do vento: de onde vem o vento e para que lado girar o capelo.
+• Força do vento em Beaufort e m/s, rajadas mostradas à parte, e uma avaliação para moer: vento fraco demais, bom tempo para moer, forte ou parar.
+• Aviso quando o vento estiver para mudar mais de 45° nas próximas 12 horas.
+• Previsão por hora e um mapa de satélite centrado no seu moinho, com uma seta de vento.
+• Notificações de mudança de vento (30 minutos antes) e de vento forte (1 hora antes).
+
+DESCUBRA, PARA TODOS
+• Mais de 1.200 moinhos holandeses no mapa, agrupados por região.
+• Página do moinho com foto, tipo, finalidade, ano de construção e se hoje é um bom dia para girar.
+• Horário de funcionamento com "aberto agora" quando disponível, além de rotas e um link para allemolens.nl.
+
+PRIVACIDADE
+Sem conta, sem anúncios, sem rastreamento. Sua localização fica no seu celular.
+
+CÓDIGO ABERTO
+O código-fonte está no GitHub (EdCafferata/molenwind). Todos os recursos são gratuitos. Se quiser, você pode deixar uma gorjeta opcional no app.
+
+Fontes: dados dos moinhos da Agência do Patrimônio Cultural da Holanda (RCE), horários do OpenStreetMap, dados meteorológicos do Open-Meteo.
