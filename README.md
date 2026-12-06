@@ -80,6 +80,8 @@ Op een eigen toestel: zet je eigen `DEVELOPMENT_TEAM` en bundle-ID in Xcode.
 - Logo opnieuw genereren: `python3 design/maak-logo.py <uit.png> <uit2.png>` (vereist Pillow).
 
 ### Android
+> Status: **ingediend bij Google Play** — in beoordeling.
+
 Kotlin + Jetpack Compose, Android 8+ (minSdk 26). JDK 21 en de Android SDK zijn nodig.
 ```bash
 cd android
