@@ -1,1 +1,1 @@
-moulin,meunier,moulin à vent,vent,direction,beaufort,pays-bas,hollande,patrimoine,rafales
+moulin,meunier,moulin à vent,direction,beaufort,pays-bas,hollande,patrimoine,rafales,tourisme,carte

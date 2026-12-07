@@ -1,1 +1,1 @@
-molino,molinero,molino de viento,viento,dirección,beaufort,países bajos,holanda,patrimonio
+molino,molinero,dirección,beaufort,países bajos,holanda,patrimonio,turismo,mapa,monumento,molen,vela

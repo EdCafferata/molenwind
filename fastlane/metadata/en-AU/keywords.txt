@@ -1,1 +1,1 @@
-windmill,miller,mill,wind,direction,beaufort,netherlands,dutch,heritage,gusts,forecast
+direction,beaufort,netherlands,dutch,heritage,gusts,forecast,molen,tourism,map,monument,sails

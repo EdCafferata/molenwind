@@ -1,1 +1,1 @@
-windmühle,mühle,müller,wind,windrichtung,beaufort,niederlande,holland,denkmal,böen
+windmühle,müller,windrichtung,beaufort,niederlande,holland,denkmal,böen,molen,tourismus,karte,segel
