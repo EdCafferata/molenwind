@@ -174,6 +174,10 @@ struct MolenDetailView: View {
                         .clipShape(.rect(cornerRadius: 14))
                         Text("Foto: \(molen.fotograaf), CC-BY-SA")
                             .font(.caption2).foregroundStyle(.secondary)
+                        // Rijksmonument-pagina van deze molen (RCE, bron van de foto); linktekst = domein + pad.
+                        if let monumentURL = molen.monumentURL {
+                            BronLink(url: monumentURL)
+                        }
                     }
 
                     Text(molen.naam).font(.title2.bold())

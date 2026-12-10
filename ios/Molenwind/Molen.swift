@@ -22,6 +22,8 @@ struct Molen: Identifiable, Decodable, Hashable {
     let web: String?
     /// OpenStreetMap-object van de molen ("node/123"), om tijden te bekijken of te verbeteren.
     let osm: String?
+    /// Rijksmonumentnummer (RCE), voor een link naar het Rijksmonumentenregister bij de foto-credit.
+    let rm: String?
 
     var coordinate: CLLocationCoordinate2D { .init(latitude: lat, longitude: lon) }
     var openingstijden: Openingstijden? { open.map(Openingstijden.init) }
@@ -32,6 +34,7 @@ struct Molen: Identifiable, Decodable, Hashable {
     var fotoURL: URL? { URL(string: foto) }
     var infoURL: URL? { URL(string: link) }
     var osmURL: URL? { osm.flatMap { URL(string: "https://www.openstreetmap.org/\($0)") } }
+    var monumentURL: URL? { rm.flatMap { URL(string: "https://monumentenregister.cultureelerfgoed.nl/monumenten/\($0)") } }
 }
 
 @Observable
