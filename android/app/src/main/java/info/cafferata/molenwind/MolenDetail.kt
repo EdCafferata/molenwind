@@ -78,6 +78,12 @@ fun MolenDetail(molen: Molen, onSluit: () -> Unit) {
             )
             Text(stringResource(R.string.foto_credit, molen.fotograaf), fontSize = 11.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant)
+            // Rijksmonument-pagina van deze molen (RCE, bron van de foto); linktekst = domein + pad (niet vertaald), issue #1.
+            molen.monumentUrl?.let { url ->
+                TextButton({ open(url) }) {
+                    Text(url.removePrefix("https://"), fontSize = 11.sp)
+                }
+            }
         }
         Column {
             Text(molen.naam, fontSize = 22.sp, fontWeight = FontWeight.Bold)

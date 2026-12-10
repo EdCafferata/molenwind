@@ -27,10 +27,13 @@ data class Molen(
     val web: String?,
     /** OpenStreetMap-object ("node/123"). */
     val osm: String?,
+    /** Rijksmonumentnummer (RCE), voor een link naar het Rijksmonumentenregister bij de foto-credit. */
+    val rm: String?,
 ) {
     val isWindmolen get() = categorie == "windmolen"
     val openingstijden get() = open?.let { Openingstijden(it) }
     val osmUrl get() = osm?.let { "https://www.openstreetmap.org/$it" }
+    val monumentUrl get() = rm?.let { "https://monumentenregister.cultureelerfgoed.nl/monumenten/$it" }
 }
 
 /** Functie in de taal van het toestel (korenmolen → corn mill, ...). */
@@ -83,7 +86,7 @@ class MolenStore private constructor(context: Context) {
                     categorie = o.getString("categorie"), functie = o.getString("functie"), type = o.getString("type"),
                     bouwjaar = o.getString("bouwjaar"), lat = o.getDouble("lat"), lon = o.getDouble("lon"),
                     foto = o.getString("foto"), fotograaf = o.getString("fotograaf"), link = o.getString("link"),
-                    open = o.optNull("open"), web = o.optNull("web"), osm = o.optNull("osm"),
+                    open = o.optNull("open"), web = o.optNull("web"), osm = o.optNull("osm"), rm = o.optNull("rm"),
                 )
             }.sortedWith { a, b -> collator.compare(a.naam, b.naam) }
         }
