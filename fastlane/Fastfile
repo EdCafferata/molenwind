@@ -1,9 +1,12 @@
 default_platform(:ios)
 
+# Issuer-ID staat bewust niet in deze repo: uit ASC_ISSUER_ID of ~/.appstoreconnect/issuer_id
+ASC_ISSUER = ENV["ASC_ISSUER_ID"] || File.read("#{Dir.home}/.appstoreconnect/issuer_id").strip
+
 # Molenwind — App Store-flow (zelfde opzet als Duski).
 # Sleutels staan lokaal in ~/.appstoreconnect/private_keys/ en komen NOOIT in deze (openbare) repo.
 KEY_DIR = "#{Dir.home}/.appstoreconnect/private_keys"
-ISSUER  = "69a6de7f-a9c3-47e3-e053-5b8c7c11a4d1"
+ISSUER  = ASC_ISSUER
 
 API_KEY_PARAMS = {
   key_id:       "G389F99P3B",
