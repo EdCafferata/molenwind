@@ -12,3 +12,57 @@ build/
 fastlane/README.md
 fastlane/report.xml
 xcuserdata/
+
+# Geheimen en privégegevens: nooit in de repo
+.env.*
+*.pfx
+*.key
+*.jks
+*.keystore
+keystore.properties
+*service-account*.json
+*wachtwoord*.txt
+*password*.txt
+*credentials*.txt
+*credentials*.json
+*secrets*.txt
+*-codes.txt
+!.env.example
+!.env.sample
+
+# Systeem-, NAS- en tijdelijke bestanden
+._*
+.smbdelete*
+@eaDir/
+\#recycle/
+Thumbs.db
+.idea/
+*.swp
+*~
+*.log
+*.bak
+*.orig
+
+# Xcode en fastlane
+.build/
+.swiftpm/
+*.xcarchive
+*.xcresult
+*.dSYM
+fastlane/Preview.html
+fastlane/test_output/
+fastlane/screenshots_flat/
+
+# Android
+.gradle/
+.kotlin/
+local.properties
+google-services.json
+*.apk
+*.aab
+*.hprof
+
+# Python
+__pycache__/
+*.pyc
+.venv/
