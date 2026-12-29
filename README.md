@@ -4,7 +4,7 @@
 
 <img src="design/molenwind-logo-1024.png" width="120" align="right" alt="Molenwind-logo">
 
-Gratis, open-source iPhone-app voor **molenaars** en **molenliefhebbers** in Nederland.
+Gratis, open-source app voor iPhone en Android, voor **molenaars** en **molenliefhebbers** in Nederland.
 
 - **Mijn molen**, voor de molenaar: wind en windrichting op precies jouw molen, kruiadvies, windstoten,
   maalweer en een waarschuwing als de wind gaat draaien.
@@ -36,7 +36,7 @@ Het idee komt van een gesprek met de molenaar in Ingen: *"wind is het allerbelan
   meldingen; iOS ververst de verwachting af en toe op de achtergrond. Er is geen server nodig.
 
 **Ontdekken**
-- Kaart met alle bestaande windmolens, gegroepeerd per regio; zoomt automatisch in op molens bij jou in de buurt.
+- Kaart met ruim 1.200 bestaande windmolens, gegroepeerd per regio; zoomt automatisch in op molens bij jou in de buurt.
 - Molenpagina met foto, type, functie, bouwjaar, "goede draaidag"-indicatie, een link naar allemolens.nl en een
   route.
 - **Openingstijden** uit OpenStreetMap, met "nu open/gesloten", in de taal van de gebruiker. De dekking is nog
