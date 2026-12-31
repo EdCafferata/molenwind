@@ -305,7 +305,7 @@ struct OpeningstijdenBlok: View {
             if let osmURL = molen.osmURL {
                 BronLink(url: osmURL)
             }
-            Text("Tip: een blauwe wimpel aan de molen betekent dat de molenaar er is en je meestal binnen mag.")
+            Text("Als de molen draait, is de molenaar aanwezig. Je kunt dan vragen of je de molen kunt bezoeken.")
                 .font(.caption).foregroundStyle(.secondary)
         }
         .padding()

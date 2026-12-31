@@ -106,7 +106,7 @@
     <string name="trakteer">Offrez quelque chose au meunier</string>
     <string name="type">Type</string>
     <string name="website">Site web</string>
-    <string name="wimpel_tip">Astuce : un fanion bleu sur le moulin signifie que le meunier est là et que l’on peut généralement entrer.</string>
+    <string name="wimpel_tip">Quand le moulin tourne, le meunier est présent. Vous pouvez alors demander si vous pouvez visiter le moulin.</string>
     <string name="wind">Vent</string>
     <string name="wind_bron">Prévision du vent : KNMI Harmonie (2 km) via Open-Meteo, CC-BY 4.0. Vent à 10 m de hauteur. Simple aide — le meunier décide.</string>
     <string name="wind_fout">Impossible de charger le vent. Tirez vers le bas pour réessayer.</string>

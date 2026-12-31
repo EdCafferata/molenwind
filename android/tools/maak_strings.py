@@ -31,7 +31,7 @@ UIT_IOS = {
     "website": "Website", "route": "Route", "dit_is_mijn_molen": "Dit is mijn molen", "maak_mijn_molen": "Maak dit mijn molen",
     "openingstijden": "Openingstijden", "nu_open": "Nu open", "nu_gesloten": "Nu gesloten",
     "tijden_bron": "Bron: OpenStreetMap. Controleer bij twijfel de website van de molen.", "tijden_onbekend": "Nog onbekend voor deze molen.",
-    "wimpel_tip": "Tip: een blauwe wimpel aan de molen betekent dat de molenaar er is en je meestal binnen mag.", "gesloten": "gesloten",
+    "wimpel_tip": "Als de molen draait, is de molenaar aanwezig. Je kunt dan vragen of je de molen kunt bezoeken.", "gesloten": "gesloten",
     "over_tekst": "Gratis en open source. Voor molenaars die de wind willen weten, en voor iedereen die molens wil ontdekken.",
     "trakteer": "Trakteer de molenaar", "fooi_vrijwillig": "Een fooi is vrijwillig. Alle functies blijven gratis.", "binnenkort": "binnenkort",
     "steun_molens": "Steun de molens zelf", "beoordelen": "Beoordelen", "schrijf_review": "Schrijf een review",

@@ -106,7 +106,7 @@
     <string name="trakteer">Invita al molinero</string>
     <string name="type">Tipo</string>
     <string name="website">Sitio web</string>
-    <string name="wimpel_tip">Consejo: un banderín azul en el molino significa que el molinero está y normalmente puedes entrar.</string>
+    <string name="wimpel_tip">Cuando el molino gira, el molinero está presente. Entonces puedes preguntar si puedes visitar el molino.</string>
     <string name="wind">Viento</string>
     <string name="wind_bron">Previsión del viento: KNMI Harmonie (2 km) vía Open-Meteo, CC-BY 4.0. Viento a 10 m de altura. Solo orientativo — decide el molinero.</string>
     <string name="wind_fout">No se pudo cargar el viento. Desliza hacia abajo para reintentar.</string>

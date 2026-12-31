@@ -106,7 +106,7 @@
     <string name="trakteer">Trakteer de molenaar</string>
     <string name="type">Type</string>
     <string name="website">Website</string>
-    <string name="wimpel_tip">Tip: een blauwe wimpel aan de molen betekent dat de molenaar er is en je meestal binnen mag.</string>
+    <string name="wimpel_tip">Als de molen draait, is de molenaar aanwezig. Je kunt dan vragen of je de molen kunt bezoeken.</string>
     <string name="wind">Wind</string>
     <string name="wind_bron">Windverwachting: KNMI Harmonie (2 km) via Open-Meteo, CC-BY 4.0. Wind op 10 m hoogte. Alleen een hulpmiddel — de molenaar beslist.</string>
     <string name="wind_fout">Kon de wind niet ophalen. Trek omlaag om opnieuw te proberen.</string>

@@ -106,7 +106,7 @@
     <string name="trakteer">Treat the miller</string>
     <string name="type">Type</string>
     <string name="website">Website</string>
-    <string name="wimpel_tip">Tip: a blue pennant on the windmill means the miller is there and you can usually go inside.</string>
+    <string name="wimpel_tip">When the windmill is turning, the miller is there. You can then ask whether you can visit the windmill.</string>
     <string name="wind">Wind</string>
     <string name="wind_bron">Wind forecast: KNMI Harmonie (2 km) via Open-Meteo, CC-BY 4.0. Wind at 10 m height. Only a guide — the miller decides.</string>
     <string name="wind_fout">Couldn’t load the wind. Pull down to try again.</string>

@@ -1890,30 +1890,30 @@
         }
       }
     },
-    "Tip: een blauwe wimpel aan de molen betekent dat de molenaar er is en je meestal binnen mag.": {
+    "Als de molen draait, is de molenaar aanwezig. Je kunt dan vragen of je de molen kunt bezoeken.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tip: a blue pennant on the windmill means the miller is there and you can usually go inside."
+            "value": "When the windmill is turning, the miller is there. You can then ask whether you can visit the windmill."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tipp: Ein blauer Wimpel an der Mühle bedeutet, dass der Müller da ist und man meist hinein darf."
+            "value": "Wenn sich die Mühle dreht, ist der Müller da. Du kannst dann fragen, ob du die Mühle besichtigen kannst."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Astuce : un fanion bleu sur le moulin signifie que le meunier est là et que l’on peut généralement entrer."
+            "value": "Quand le moulin tourne, le meunier est présent. Vous pouvez alors demander si vous pouvez visiter le moulin."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consejo: un banderín azul en el molino significa que el molinero está y normalmente puedes entrar."
+            "value": "Cuando el molino gira, el molinero está presente. Entonces puedes preguntar si puedes visitar el molino."
           }
         }
       }

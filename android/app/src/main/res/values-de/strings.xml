@@ -106,7 +106,7 @@
     <string name="trakteer">Dem Müller etwas spendieren</string>
     <string name="type">Typ</string>
     <string name="website">Website</string>
-    <string name="wimpel_tip">Tipp: Ein blauer Wimpel an der Mühle bedeutet, dass der Müller da ist und man meist hinein darf.</string>
+    <string name="wimpel_tip">Wenn sich die Mühle dreht, ist der Müller da. Du kannst dann fragen, ob du die Mühle besichtigen kannst.</string>
     <string name="wind">Wind</string>
     <string name="wind_bron">Windvorhersage: KNMI Harmonie (2 km) über Open-Meteo, CC-BY 4.0. Wind in 10 m Höhe. Nur eine Hilfe — der Müller entscheidet.</string>
     <string name="wind_fout">Wind konnte nicht geladen werden. Zum Aktualisieren nach unten ziehen.</string>
