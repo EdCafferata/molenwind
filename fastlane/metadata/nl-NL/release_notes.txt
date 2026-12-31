@@ -1,1 +1,3 @@
-Eerste versie van Molenwind.
+- De knop 'Schrijf een review' werkt nu, en je kunt ook alleen sterren geven.
+- Nieuwe tip bij de molens over het bezoeken van een draaiende molen.
+- Bronnen zijn aan te tikken: OpenStreetMap en het Rijksmonumentenregister per molen.

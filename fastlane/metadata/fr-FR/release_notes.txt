@@ -1,1 +1,3 @@
-Première version de Molenwind.
+- Le bouton pour écrire un avis fonctionne désormais, et vous pouvez aussi donner simplement des étoiles.
+- Nouveau conseil pour visiter un moulin lorsqu'il tourne.
+- Les sources sont cliquables : OpenStreetMap et le registre néerlandais des monuments pour chaque moulin.

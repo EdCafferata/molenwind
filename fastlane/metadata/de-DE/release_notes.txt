@@ -1,1 +1,3 @@
-Erste Version von Molenwind.
+- Die Schaltfläche zum Schreiben einer Rezension funktioniert jetzt, und du kannst auch nur Sterne vergeben.
+- Neuer Tipp zum Besuch einer Mühle, die sich gerade dreht.
+- Quellen lassen sich antippen: OpenStreetMap und das niederländische Denkmalregister für jede Mühle.

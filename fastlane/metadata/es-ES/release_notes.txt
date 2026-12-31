@@ -1,1 +1,3 @@
-Primera versión de Molenwind.
+- El botón para escribir una reseña ya funciona, y también puedes dejar solo estrellas.
+- Nuevo consejo para visitar un molino cuando está girando.
+- Las fuentes se pueden pulsar: OpenStreetMap y el registro neerlandés de monumentos de cada molino.
