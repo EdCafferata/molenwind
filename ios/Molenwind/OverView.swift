@@ -77,18 +77,16 @@ struct OverView: View {
                 }
 
                 Section {
-                    if let url = AppInfo.reviewURL {
-                        Link(destination: url) { Label("Schrijf een review", systemImage: "star.bubble.fill") }
-                    } else {
-                        Label("Schrijf een review", systemImage: "star.bubble")
-                            .foregroundStyle(.secondary)
+                    Link(destination: AppInfo.reviewURL) {
+                        Label("Schrijf een review", systemImage: "star.bubble.fill").foregroundStyle(.orange)
+                    }
+                    Link(destination: AppInfo.storeURL) {
+                        Label("Geef alleen sterren", systemImage: "star.fill").foregroundStyle(.orange)
                     }
                 } header: {
                     Text("Beoordelen")
                 } footer: {
-                    Text(AppInfo.reviewURL == nil
-                         ? "Kan zodra Molenwind in de App Store staat."
-                         : "Een review helpt andere molenaars en molenliefhebbers de app te vinden.")
+                    Text("Ed, de ontwikkelaar, heeft het liefst een geschreven review. Die helpt andere molenaars en molenliefhebbers de app te vinden. Weinig tijd? Geef dan sterren op de App Store-pagina.")
                 }
 
                 Section("Bronnen") {

@@ -904,34 +904,6 @@
         }
       }
     },
-    "Kan zodra Molenwind in de App Store staat.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Available once Molenwind is in the App Store."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Möglich, sobald Molenwind im App Store ist."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Possible dès que Molenwind sera sur l’App Store."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disponible cuando Molenwind esté en la App Store."
-          }
-        }
-      }
-    },
     "Kies de molen waar je maalt. Je ziet dan de wind, de windrichting en de stoten op precies die plek.": {
       "localizations": {
         "en": {
@@ -2953,6 +2925,62 @@
           "stringUnit": {
             "state": "translated",
             "value": "temporal duro"
+          }
+        }
+      }
+    },
+    "Geef alleen sterren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Just give stars"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur Sterne vergeben"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Donner seulement des étoiles"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dar solo estrellas"
+          }
+        }
+      }
+    },
+    "Ed, de ontwikkelaar, heeft het liefst een geschreven review. Die helpt andere molenaars en molenliefhebbers de app te vinden. Weinig tijd? Geef dan sterren op de App Store-pagina.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ed, the developer, prefers a written review. It helps other millers and windmill lovers find the app. Short on time? Give stars on the App Store page."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ed, der Entwickler, freut sich am meisten über eine geschriebene Bewertung. Sie hilft anderen Müllern und Mühlenfreunden, die App zu finden. Wenig Zeit? Dann vergib Sterne auf der App-Store-Seite."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ed, le développeur, préfère un avis écrit. Il aide d’autres meuniers et amoureux des moulins à trouver l’app. Peu de temps ? Donnez des étoiles sur la page App Store."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ed, el desarrollador, prefiere una reseña escrita. Ayuda a otros molineros y amantes de los molinos a encontrar la app. ¿Poco tiempo? Da estrellas en la página del App Store."
           }
         }
       }

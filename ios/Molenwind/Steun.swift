@@ -4,12 +4,10 @@ import Observation
 
 /// Instellingen voor steun en reviews.
 enum AppInfo {
-    /// App Store-id zodra de app in de store staat (dan verschijnt de knop "Schrijf een review").
-    static let appStoreID: String? = nil
-
-    static var reviewURL: URL? {
-        appStoreID.flatMap { URL(string: "https://apps.apple.com/app/id\($0)?action=write-review") }
-    }
+    /// App Store-pagina van de app; daar geef je met één tik sterren.
+    static let storeURL = URL(string: "https://apps.apple.com/app/id6836030027")!
+    /// Opent direct het reviewformulier in de App Store.
+    static let reviewURL = URL(string: "https://apps.apple.com/app/id6836030027?action=write-review")!
 
     /// Na hoeveel verschillende gebruiksdagen we (hooguit) om een beoordeling vragen.
     /// Apple toont de vraag zelf maximaal 3× per jaar, ongeacht hoe vaak we het aanroepen.
